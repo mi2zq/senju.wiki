@@ -1,4 +1,4 @@
-# First
+## First
 
 Making `~/.senju` directory.
 
@@ -6,7 +6,7 @@ Making `~/.senju` directory.
 
 or `$ senju init`.
 
-# Credentials
+## Add Credentials
 
 Edit `~/.senju/credentials`.
 
@@ -16,24 +16,14 @@ Edit `~/.senju/credentials`.
 
 type is `github`, `gitlab`, or `trello`.
 
-### Projects
+## Add Projects
 
 Edit `~/.senju/projects`.
 
 ```
 <project name>:
   repo: <team/repository>
-  type: <repository type>
+  type: <credential name>
 ```
 
-or interactively `$ senju add <name>`.
-
-## Usage
-
-All repository issues.
-
-    $ senju
-
-Repository issues.
-
-    $ senju <repository alias> [issues]
+or interactively `$ senju add <name>` command.
